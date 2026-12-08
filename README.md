@@ -91,7 +91,7 @@ Repository Structure
     04_change_analysis.ipynb  → baseline, transects, NSM/EPR/LRR,
                                   erosion/accretion map
 
-/docs          → methodology write-up, weekly video links
+/docs          → methodology write-up
 /outputs       → final maps, figures
     lagos_erosion_accretion_map_2017_2026.png
 Getting Started
